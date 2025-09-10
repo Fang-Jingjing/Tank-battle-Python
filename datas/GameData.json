@@ -1,0 +1,8 @@
+{
+	"gamedata":{
+		"level" : 1,
+		"tips" : true,
+		"difficulty" : 1,
+		"multi_player" : false
+	}
+}
